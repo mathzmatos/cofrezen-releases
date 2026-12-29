@@ -21,4 +21,4 @@ Quando sai uma versão nova, o Saldo mostra **Atualizar** no canto inferior esqu
 
 ## Seus dados
 
-Ficam só no seu Mac. O Saldo usa a internet apenas para procurar e baixar atualizações aqui.
+Ficam só no seu Mac. O Cofrezen usa a internet apenas para procurar e baixar atualizações aqui.
