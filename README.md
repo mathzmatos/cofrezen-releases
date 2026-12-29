@@ -1,4 +1,6 @@
-# Saldo
+# Cofrezen
+Dinheiro no cofre, cabeça zen.
+
 
 Controle de gastos pessoais para Mac: o que entra, o que sai, os gastos fixos e as metas, com o valor que ainda está livre para gastar no mês.
 
@@ -6,7 +8,7 @@ Controle de gastos pessoais para Mac: o que entra, o que sai, os gastos fixos e 
 
 Precisa de um Mac com chip Apple (M1 ou mais novo) e macOS 14.5 ou mais novo.
 
-1. [Baixe o Saldo](https://github.com/mathzmatos/saldo-releases/releases/latest/download/Saldo.dmg).
+1. [Baixe o Cofrezen](https://github.com/mathzmatos/saldo-releases/releases/latest/download/Saldo.dmg).
 2. Abra o arquivo e arraste o Saldo para a pasta Aplicativos.
 3. Abra o Saldo. Na primeira vez, o macOS avisa que não conseguiu verificar o app. Feche o aviso.
 4. Vá em Ajustes do Sistema → Privacidade e Segurança, desça até a mensagem sobre o Saldo e clique em **Abrir Mesmo Assim**.
